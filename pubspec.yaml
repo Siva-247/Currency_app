@@ -1,0 +1,46 @@
+name: currency_converter
+description: A Smart Currency Converter app using Riverpod and OpenAPI-powered API integration.
+publish_to: 'none' # Remove this line if you plan to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 💱 State management
+  flutter_riverpod: ^2.6.1
+
+  # 🌐 HTTP requests (works for web & desktop)
+  http: ^1.2.2
+  dio: ^5.2.1
+
+  # ✨ Modern Google Fonts
+  google_fonts: ^6.1.0
+
+  # 🎞️ Simple animations
+  flutter_animate: ^4.3.0
+
+  # 📦 JSON serialization (optional, for OpenAPI client)
+  json_annotation: ^4.9.0
+
+  # 🧩 Cupertino icons (iOS style)
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.9
+  json_serializable: ^6.9.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/currency_names.json
+
+
